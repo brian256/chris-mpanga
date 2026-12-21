@@ -45,5 +45,6 @@ These notes come from summaries and online copies, not legal advice.
 
 - [ ] Choose where form messages go, then set `FORM_ENDPOINT` in `site/site.js`
 - [ ] Test the urgent route from start to finish
+- [ ] Remove the `robots` noindex line from each page in `site/`
 - [ ] Add a privacy notice
 - [ ] Choose the web address and hosting

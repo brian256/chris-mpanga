@@ -18,7 +18,11 @@ templates belong in private storage, not here.
 
 ## See the site
 
-Open `site/index.html` in a browser. The forms are drafts: they show a notice and
+The draft is previewed at https://olympia-associates.ca/chris/, from a copy of
+`site/` in the `chris/` folder of `brian256/olympia-associates`. Edit the pages
+here, then copy `site/` across. You can also open `site/index.html` in a browser.
+
+Search engines are asked not to list the draft. The forms are drafts: they show a notice and
 send nothing until `FORM_ENDPOINT` is set in `site/site.js`.
 
 ## Placeholders
