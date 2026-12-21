@@ -1,0 +1,49 @@
+# Before launch
+
+## Legal checks for a Ugandan advocate
+
+- [ ] **Receiving client money.** The [2023 amendment to the Foreign Exchange
+      Act](https://bills.parliament.ug/attachments/Foreign%20Exchange%20(Amendment)%20Act,%202023.pdf)
+      defines a money remittance business as foreign currency transfers that
+      accept money to be sent to persons in Uganda or another country. A licence
+      needs a company with at least two shareholders and capital of 10,000 currency
+      points (UGX 200 million at UGX 20,000 a point). Ask whether receiving a
+      client's wire and paying approved bills falls inside this. The templates
+      assume clients send money through a bank or licensed service.
+- [ ] **Personal data.** Ask about registering with the Personal Data Protection
+      Office, and about consent to store data abroad
+      ([summary](https://www.dlapiperdataprotection.com/index.html?t=law&c=UG)).
+- [ ] **Powers of attorney.** The [Registration of Titles
+      Act](https://ulii.org/en/akn/ug/act/ord/1922/22/eng@2023-12-31), sections 130
+      and 131, sets the form, registration and who may witness one signed abroad.
+      Confirm the rules for the countries where clients live.
+- [ ] **The client agreement.** Review it all, above all sections 4, 7, 8 and 10,
+      and whether stamp duty applies.
+- [ ] **Business registration, tax and any licence** for managing property.
+
+These notes come from summaries and online copies, not legal advice.
+
+## Facts from Chris
+
+- [ ] Answers to the questions in `content/chris-bio.md`
+- [ ] Phone, urgent number, email and hours
+- [ ] Fees for a single visit and for monthly care
+- [ ] Reply times he can keep while on the road
+- [ ] A photo of him at work, and his permission to publish the portrait
+- [ ] One real testimonial, with written permission
+
+## Promises Chris must be able to keep
+
+- [ ] The first call is free
+- [ ] No spending without written approval
+- [ ] Same-day word when something changes on a client's land
+- [ ] A receipt for every payment, and a report after every job
+- [ ] No undisclosed commissions
+- [ ] Two referees who will take a call
+
+## Technical
+
+- [ ] Choose where form messages go, then set `FORM_ENDPOINT` in `site/site.js`
+- [ ] Test the urgent route from start to finish
+- [ ] Add a privacy notice
+- [ ] Choose the web address and hosting

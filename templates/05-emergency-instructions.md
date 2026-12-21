@@ -1,0 +1,40 @@
+# Emergency instructions
+
+> **Draft for review.** This is a working template, not legal advice. A Ugandan
+> advocate must review it before anyone signs. Do not commit completed copies to
+> this public repository.
+
+The client completes this at the start, so Chris can act quickly later. Review it
+every [6 months].
+
+**Client:** [name]  **Agreement:** [number]  **Last reviewed:** [date]
+
+## Reaching the client
+
+| Order | Name | Phone | Time zone | Wake them at night? |
+|---|---|---|---|---|
+| 1 | | | | Yes / No |
+| 2 | | | | Yes / No |
+
+## What Chris may do before reaching the client
+
+| Situation | Chris may | Spend up to (UGX) |
+|---|---|---|
+| Break-in or damage | Report to police, secure the property, take photos | |
+| Fire, flood or storm | Call for help, make the property safe | |
+| Someone building or fencing on the land | Photograph, inform local leaders, call [advocate] | |
+| Relative seriously ill | Go to them, arrange transport to [hospital] | |
+| A payment looks wrong | Stop further payments, contact the bank or provider | Nothing |
+
+## Useful contacts
+
+| | Name | Phone |
+|---|---|---|
+| Police emergency | Uganda Police | 999 |
+| Nearest police station | | |
+| LC1 chairperson | | |
+| Neighbour or caretaker | | |
+| Advocate | | |
+| Doctor or hospital | | |
+
+If someone is in danger, the first call is to the emergency services.
