@@ -11,7 +11,7 @@ templates belong in private storage, not here.
 
 | Folder | What it holds |
 |---|---|
-| `site/` | The website: home, about and contact pages. Plain HTML, CSS and JavaScript, with no build step |
+| `site/` | The website: home, `/about`, `/contact`, and `/development`, where Chris answers questions and shares links. Plain HTML, CSS and JavaScript, with no build step |
 | `content/` | Chris's bio in several lengths, and the questions that will complete it |
 | `templates/` | Blank client agreement, job order, payment, report and emergency forms |
 | `docs/` | The Claude agents plan, and what must be confirmed before launch |
@@ -20,7 +20,8 @@ templates belong in private storage, not here.
 
 The draft is previewed at https://olympia-associates.ca/chris/, from a copy of
 `site/` in the `chris/` folder of `brian256/olympia-associates`. Edit the pages
-here, then copy `site/` across. You can also open `site/index.html` in a browser.
+here, then copy `site/` across. To view it locally, run
+`python3 -m http.server --directory site` and open http://localhost:8000.
 
 Search engines are asked not to list the draft. The forms are drafts: they show a notice and
 send nothing until `FORM_ENDPOINT` is set in `site/site.js`.
@@ -30,5 +31,5 @@ send nothing until `FORM_ENDPOINT` is set in `site/site.js`.
 Anything in `[square brackets]` still needs a real fact. List what is left with:
 
 ```
-grep -rnoE "\[[A-Za-z][^]]*\]" site/*.html content templates
+grep -rnoE --include='*.html' --include='*.md' "\[[A-Za-z][^]]*\]" site content templates
 ```
