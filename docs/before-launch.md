@@ -17,8 +17,9 @@
       Act](https://ulii.org/en/akn/ug/act/ord/1922/22/eng@2023-12-31), sections 130
       and 131, sets the form, registration and who may witness one signed abroad.
       Confirm the rules for the countries where clients live.
-- [ ] **The client agreement.** Review it all, above all sections 4, 7, 8 and 10,
-      and whether stamp duty applies.
+- [ ] **The work order and agreement.** Review both, above all the clauses on money,
+      privacy, emergencies and responsibility, whether a written "I approve" is
+      enough to accept a work order, and whether stamp duty applies.
 - [ ] **Terms and privacy statement.** Modelled on Olympia & Associates' pages, with
       Ugandan law in place of Albertan. Olympia promises that client data never
       goes into AI tools. Chris can't promise that if Claude agents do his desk

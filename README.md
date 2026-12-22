@@ -11,9 +11,10 @@ templates belong in private storage, not here.
 
 | Folder | What it holds |
 |---|---|
-| `site/` | The website: home, `/about`, `/contact`, `/intake`, and `/development`, where Chris answers questions and shares links. Plain HTML, CSS and JavaScript, with no build step |
+| `site/` | The website: home, `/about`, `/contact`, `/intake`, `/samples`, and `/development`, where Chris answers questions and shares links. Plain HTML, CSS and JavaScript, with no build step |
 | `content/` | Chris's bio in several lengths, and the questions that will complete it |
-| `templates/` | Blank client agreement, job order, payment, report and emergency forms |
+| `documents/` | The wording of the work order (one-off jobs) and agreement (repeating work), and the script that builds them |
+| `templates/` | Blank work order, agreement, payment, report and emergency forms |
 | `docs/` | The Claude agents plan, and what must be confirmed before launch |
 
 ## See the site
@@ -29,8 +30,13 @@ on WhatsApp. Chris's number and email are set at the top of `site/site.js` and o
 the home and contact pages.
 
 The intake questions are plain text in `site/intake/intake-items.js`. Chris's own
-copy, with his checks and a summary for the job order, is at `intake/?for=chris`.
-The terms and privacy statement are in `site/legal.js`, and must match `templates/`.
+copy, with his checks and a summary for the paperwork, is at `intake/?for=chris`.
+The terms and privacy statement are in `site/legal.js`, and must match `documents/documents.mjs`.
+
+After changing the work order or agreement, run `node documents/build.mjs`. It
+rewrites templates 01 and 02 and the watermarked samples shown at `/samples`. The
+site shows pictures of the pages, so there is no file to download, though anyone
+can still take a screenshot. The names and figures in the samples are made up.
 
 ## Placeholders
 
