@@ -13,10 +13,10 @@
 - [ ] **Personal data.** Ask about registering with the Personal Data Protection
       Office, and about consent to store data abroad
       ([summary](https://www.dlapiperdataprotection.com/index.html?t=law&c=UG)).
-- [ ] **Powers of attorney.** The [Registration of Titles
-      Act](https://ulii.org/en/akn/ug/act/ord/1922/22/eng@2023-12-31), sections 130
-      and 131, sets the form, registration and who may witness one signed abroad.
-      Confirm the rules for the countries where clients live.
+- [ ] **ID checks.** No work starts without a copy of the client's ID and a check
+      that it is genuine. Decide how each country's IDs are checked, and which
+      private channel and storage hold the copies. Ask the advocate what the data
+      protection law requires for keeping ID copies, and for how long.
 - [ ] **The work order and agreement.** Review both, above all the clauses on money,
       privacy, emergencies and responsibility, and whether stamp duty applies.
 - [ ] **Typed acceptance.** Clients accept by typing "I approve" or "I agree".
@@ -24,8 +24,9 @@
       Act](https://ulii.org/akn/ug/act/2011/8/eng@2011-03-18/source.pdf) accepts
       contracts and signatures made electronically, and says a contract is formed
       when the acceptance is received. It leaves out powers of attorney, wills and
-      registrable land documents. Whoever relies on a message must be able to prove
-      it is genuine, so keep the original email or WhatsApp message.
+      registrable land documents, which Chris doesn't handle. Whoever relies on a
+      message must be able to prove it is genuine, so keep the original email or
+      WhatsApp message.
 - [ ] **Terms and privacy statement.** Modelled on Olympia & Associates' pages, with
       Ugandan law in place of Albertan. Olympia promises that client data never
       goes into AI tools. Chris can't promise that if Claude agents do his desk

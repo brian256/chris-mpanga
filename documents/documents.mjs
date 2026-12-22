@@ -22,8 +22,23 @@ const parties = (fill) => [
     ['You are', fill('Jane Sample, of Toronto, Canada', '[full name, city and country]')],
     ['Your email and WhatsApp', fill('jane@example.com, or WhatsApp on +1 416 555 0142', '[email address and number you’ll approve from]')],
     ['Best time to call', fill('Weekday evenings in Toronto', '[days and times]')],
-    ['Identity checked', fill('Passport, seen on a video call', '[document and date]')],
   ),
+];
+
+// The copy of the ID is filed privately, never attached to this document.
+const identity = (fill) => [
+  h('Your ID'),
+  facts(
+    ['Type of ID', fill('Passport', '[passport or other government ID]')],
+    ['Name on the ID', fill('Jane Sample', '[exactly as printed]')],
+    ['Date of birth', fill('1 January 1980', '[date]')],
+    ['ID number', fill('SAMPLE000', '[number]')],
+    ['Issued and expires', fill('1 March 2022, expires 1 March 2032', '[issue date], expires [expiry date]')],
+    ['Issuing authority', fill('[issuing authority]', '[office and country]')],
+    ['Copy received', fill('Yes, filed privately', '[date]')],
+    ['Checked as genuine', fill('[how and when]', '[how, by whom and when]')],
+  ),
+  p('No work starts until I have a copy of your ID and have checked that it’s genuine. If I can’t confirm it, I don’t start, and I return any money you’ve sent. I use the copy only to confirm who you are, and keep it in a private file apart from this document.'),
 ];
 
 const people = (fill) => [
@@ -46,12 +61,12 @@ const approvals = (fill, access) => [
 ];
 
 const WONT_DO = [
-  p('Without separate written authority from you, I won’t:'),
+  p('I don’t handle powers of attorney, wills or land transfers. A lawyer does those.'),
   list(
-    'sign anything in your name',
-    'sell, buy, lease, charge or transfer property',
-    'borrow, lend or invest your money',
-    'settle a dispute or make a commitment for you',
+    'I don’t sign anything in your name.',
+    'I don’t sell or charge your property.',
+    'I don’t borrow, lend or invest your money.',
+    'I don’t lease your property, settle a dispute or make a commitment for you unless you’ve told me to in writing.',
   ),
   p('I don’t give legal, tax, medical or investment advice. When you need a lawyer, surveyor or valuer, I’ll say so.'),
 ];
@@ -130,7 +145,7 @@ const accept = (fill, kind) => {
       ['Accepted by', `Sending you this ${doc}`, fill(`Typing “${phrase}” (sample)`, `Typing “${phrase}”`)],
       ['Date and time', fill('Sample, not sent', ''), fill('Sample, not sent', '')],
     ),
-    p(`I confirm in writing that I’ve received it before I start. Your yes covers only this version, so any change needs a new one. If you prefer, we can both sign by hand instead. A typed yes can’t replace a power of attorney, a land transfer or any other document that the law requires in a different form.`),
+    p(`I confirm in writing that I’ve received it before I start. Your yes covers only this version, so any change needs a new one. If you prefer, we can both sign by hand instead.`),
   ];
 };
 
@@ -147,6 +162,7 @@ export const workOrder = (fill) => ({
   blocks: [
     h('Who this is between'),
     ...parties(fill),
+    ...identity(fill),
     h('The job'),
     facts(
       ['Service', fill('Estate management', 'Estate management / Financial agent / Liaison or private errand')],
@@ -210,6 +226,7 @@ export const agreement = (fill) => ({
     h('Who this is between'),
     ...parties(fill),
     p('You appoint me as an independent agent to do the work below in Greater Kampala: Kampala, Wakiso, Entebbe and Mukono.'),
+    ...identity(fill),
     h('The work, and how often'),
     grid(
       ['What I look after', 'What I do each time', 'How often'],
@@ -246,7 +263,6 @@ export const agreement = (fill) => ({
     ...approvals(fill, fill('5 am to 9 pm, East Africa Time. Leave a text at other times and I’ll see it within a few hours.', '5 am to 9 pm, East Africa Time, with texts left at other times seen within a few hours / Round the clock, paid')),
     h('What I won’t do'),
     ...WONT_DO,
-    p('Dealing with registered land needs a power of attorney in the legal form, signed before an authorised witness and registered in Uganda. Take legal advice before granting one.'),
     h('Your money'),
     ...MONEY,
     p('I send you a statement [monthly], and a final one when the agreement ends. It shows what came in, what went out and what’s left.'),
