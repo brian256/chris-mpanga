@@ -26,7 +26,8 @@ These notes come from summaries and online copies, not legal advice.
 ## Facts from Chris
 
 - [ ] Answers to the questions in `content/chris-bio.md`
-- [ ] Phone, urgent number, email and hours
+- [x] Phone, email and hours
+- [ ] What an urgent caller should do between 9 pm and 5 am
 - [ ] Fees for a single visit and for monthly care
 - [ ] Reply times he can keep while on the road
 - [ ] A photo of him at work, and his permission to publish the portrait
@@ -43,7 +44,8 @@ These notes come from summaries and online copies, not legal advice.
 
 ## Technical
 
-- [ ] Choose where form messages go, then set `FORM_ENDPOINT` in `site/site.js`
+- [ ] Decide whether to replace the copy-and-send box with a form service. It needs an
+      account in Chris's name, and a check on how long it keeps private messages
 - [ ] Test the urgent route from start to finish
 - [ ] Remove the `robots` noindex line from each page in `site/`
 - [ ] Remove `site/development/` and its footer links

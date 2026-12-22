@@ -23,8 +23,10 @@ The draft is previewed at https://olympia-associates.ca/chris/, from a copy of
 here, then copy `site/` across. To view it locally, run
 `python3 -m http.server --directory site` and open http://localhost:8000.
 
-Search engines are asked not to list the draft. The forms are drafts: they show a notice and
-send nothing until `FORM_ENDPOINT` is set in `site/site.js`.
+Search engines are asked not to list the draft. The forms send nothing themselves:
+they open a box with the finished message, for the visitor to copy, email or send
+on WhatsApp. Chris's number and email are set at the top of `site/site.js` and on
+the home and contact pages.
 
 ## Placeholders
 
