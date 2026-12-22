@@ -85,8 +85,15 @@ people involved.
 
 Where harm to people or serious damage to property is likely and the client can't
 be reached, Chris may take reasonable steps and spend up to **UGX [limit]**. He
-contacts the client as soon as he can and explains each cost. Chris is not an
-emergency, security or medical service.
+contacts the client as soon as he can and explains each cost.
+
+In any emergency, the client or whoever is there calls the police on 999 first.
+Chris is not an emergency, security or medical service.
+
+Chris answers calls and messages from 5 am to 9 pm, East Africa Time. Messages
+left outside those hours are seen within a few hours. Round-the-clock access
+applies only if the client has chosen it in a job order, for the fee stated
+there.
 
 ## 9. Other people's work
 

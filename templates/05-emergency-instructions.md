@@ -37,4 +37,7 @@ every [6 months].
 | Advocate | | |
 | Doctor or hospital | | |
 
-If someone is in danger, the first call is to the emergency services.
+In any emergency, call the police on 999 first, then Chris on +256 775 887 644.
+
+**Access to Chris:** Standard, 5 am to 9 pm East Africa Time, with texts left at
+other times seen within a few hours / Round the clock, paid

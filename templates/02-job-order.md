@@ -24,6 +24,7 @@
 | Item | Amount (UGX or [currency]) |
 |---|---|
 | Chris's fee | |
+| Round-the-clock access: No / Yes, at [fee] a month | |
 | Expenses, up to | |
 | Payments to others, up to | |
 | **Most this job can cost without new approval** | |

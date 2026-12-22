@@ -27,7 +27,9 @@ These notes come from summaries and online copies, not legal advice.
 
 - [ ] Answers to the questions in `content/chris-bio.md`
 - [x] Phone, email and hours
-- [ ] What an urgent caller should do between 9 pm and 5 am
+- [x] Urgent calls outside 5 am to 9 pm: police first, then leave a text
+- [ ] The fee for round-the-clock access, how fast Chris answers on it, and who
+      covers when he is travelling, asleep or ill
 - [ ] Fees for a single visit and for monthly care
 - [ ] Reply times he can keep while on the road
 - [ ] A photo of him at work, and his permission to publish the portrait
