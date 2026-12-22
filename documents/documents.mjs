@@ -38,7 +38,7 @@ const identity = (fill) => [
     ['Copy received', fill('Yes, filed privately', '[date]')],
     ['Checked as genuine', fill('[how and when]', '[how, by whom and when]')],
   ),
-  p('No work starts until I have a copy of your ID and have checked that it’s genuine. If I can’t confirm it, I don’t start, and I return any money you’ve sent. I use the copy only to confirm who you are, and keep it in a private file apart from this document.'),
+  p('No work starts until I have a copy of your ID and have checked that it’s genuine. If I can’t confirm it, I don’t start, and I return any money you’ve sent. You send the copy through a private upload link that opens with a one-time code. I use it only to confirm who you are, and keep it in a private file apart from this document.'),
 ];
 
 const people = (fill) => [
@@ -90,7 +90,7 @@ const YOUR_PART = p('You tell me the truth about the work, including any dispute
 const PRIVACY = [
   list(
     'I don’t discuss your affairs with anyone you haven’t named here, including relatives, unless the law requires it.',
-    'You agree that I may keep the personal information this work needs, and store it outside Uganda with the services listed here: Gmail, WhatsApp and [others].',
+    'You agree that I may keep the personal information this work needs, and store it outside Uganda with the services listed here: Gmail, WhatsApp, [private upload service] and [others].',
     'I may use AI software, [service], to sort requests, draft reports and keep records. I check anything important before it reaches you. AI never approves a payment or makes a decision for you.',
     'You can ask to see, correct or delete your information, or tell me to stop using it. I answer a request to see it within 30 days, and a request to stop within 14 days.',
     'If your information is lost or seen by someone who shouldn’t have it, I tell you promptly and report it to the Personal Data Protection Office as the law requires.',

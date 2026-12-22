@@ -15,7 +15,8 @@ templates belong in private storage, not here.
 | `content/` | Chris's bio in several lengths, and the questions that will complete it |
 | `documents/` | The wording of the work order (one-off jobs) and agreement (repeating work), and the script that builds them |
 | `templates/` | Blank work order, agreement, payment, report and emergency forms |
-| `docs/` | The Claude agents plan, and what must be confirmed before launch |
+| `upload/` | The private upload for ID copies. Built, not live |
+| `docs/` | The [workplan](docs/workplan.md) and the Claude agents plan |
 
 ## See the site
 
