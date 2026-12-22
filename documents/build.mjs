@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
-import { agreement, workOrder } from './documents.mjs';
+import { acceptance, agreement, workOrder } from './documents.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -25,6 +25,7 @@ const toMarkdown = (doc) => {
     ({
       heading: () => `## ${++n}. ${b.text}`,
       text: () => b.text,
+      notice: () => `> **${b.text}**`,
       list: () => b.items.map((item) => `- ${item}`).join('\n'),
       facts: () => table(['', ''], b.rows),
       grid: () => table(b.head, b.rows),
@@ -46,14 +47,15 @@ const toHtml = (doc) => {
     ({
       heading: () => `<h2>${++n}. ${rich(b.text)}</h2>`,
       text: () => `<p>${rich(b.text)}</p>`,
+      notice: () => `<p class="notice">${rich(b.text)}</p>`,
       list: () => `<ul>${b.items.map((i) => `<li>${rich(i)}</li>`).join('')}</ul>`,
       facts: () => `<table class="facts">${b.rows.map(([k, v]) => `<tr><th>${rich(k)}</th><td>${rich(v)}</td></tr>`).join('')}</table>`,
-      grid: () => `<table class="${b.sign ? 'grid sign' : 'grid'}"><tr>${cells('th', b.head)}</tr>${b.rows.map((r) => `<tr>${cells('td', r)}</tr>`).join('')}</table>`,
+      grid: () => `<table class="grid"><tr>${cells('th', b.head)}</tr>${b.rows.map((r) => `<tr>${cells('td', r)}</tr>`).join('')}</table>`,
     })[b.type]();
   return `<!doctype html><html lang="en"><meta charset="utf-8"><title>Sample ${doc.title}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Young+Serif&display=block">
 <style>
-  @page{size:A4;margin:14mm 17mm 18mm}
+  @page{size:A4;margin:13mm 17mm 16mm}
   *{box-sizing:border-box}
   body{margin:0;color:#43182F;font:10pt/1.42 Figtree,'Segoe UI',sans-serif;-webkit-print-color-adjust:exact}
   .top{display:flex;justify-content:space-between;align-items:flex-end;gap:10mm;padding-bottom:5mm;border-bottom:1.2mm solid #A33A1C}
@@ -62,15 +64,16 @@ const toHtml = (doc) => {
   .from small{display:block;font:9pt/1.4 Figtree,sans-serif}
   .refs{display:flex;gap:10mm;margin:4mm 0 0}
   .refs strong{display:block;font-size:9pt}
-  h2{margin:5mm 0 1.6mm;font:400 14pt/1.2 'Young Serif',Georgia,serif;break-after:avoid}
+  h2{margin:4.4mm 0 1.4mm;font:400 14pt/1.2 'Young Serif',Georgia,serif;break-after:avoid}
   p{margin:0 0 2mm} ul{margin:0 0 2mm;padding-left:5mm} li{margin-bottom:1mm}
   p,li,tr{break-inside:avoid}
   table{width:100%;border-collapse:collapse;margin:0 0 3mm}
   th,td{padding:1.35mm 2.5mm;text-align:left;vertical-align:top;border-bottom:.25mm solid #D9BFC9}
   .facts th{width:46mm;font-weight:700;padding-left:0}
   .grid tr:first-child th{background:#FCE3D0;font-weight:700;border:0}
-  p:has(+ .sign){break-after:avoid}
-  .grid{break-inside:avoid} .sign td{height:10mm} .sign td:first-child{width:28mm;font-weight:700}
+  .notice{margin:3mm 0;padding:3mm 4mm;border:.5mm solid #A33A1C;font-weight:600}
+  .notice,p:has(+ .notice){break-after:avoid}
+  .grid{break-inside:avoid}
   .mark{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none}
   .mark div{transform:rotate(-52deg);text-align:center;color:#A33A1C;opacity:.17;font:800 118pt/.9 Figtree,sans-serif;white-space:nowrap}
   .mark span{display:block;font-size:21pt;line-height:1.6}
@@ -114,6 +117,7 @@ const spoken = (doc) => {
     ({
       heading: () => `<h3>${rich(b.text)}</h3>`,
       text: () => `<p>${rich(b.text)}</p>`,
+      notice: () => `<p>${rich(b.text)}</p>`,
       list: () => `<ul>${b.items.map((i) => `<li>${rich(i)}</li>`).join('')}</ul>`,
       facts: () => `<ul>${b.rows.map((r) => `<li>${rich(r.join(': '))}</li>`).join('')}</ul>`,
       grid: () => `<ul>${b.rows.map((r) => `<li>${rich(r.filter(Boolean).join(': '))}</li>`).join('')}</ul>`,
@@ -124,4 +128,5 @@ const data = Object.fromEntries([workOrder, agreement].map((make) => {
   const doc = make((sample) => sample);
   return [doc.file, { title: doc.title, pages: pages[doc.file], text: spoken(doc) }];
 }));
+writeFileSync(`${root}site/approve/wording.js`, `// Built by documents/build.mjs.\nconst ACCEPTANCE = ${JSON.stringify(acceptance, null, 2)};\n`);
 writeFileSync(`${site}pages.js`, `// Built by documents/build.mjs.\nconst SAMPLES = ${JSON.stringify(data, null, 1)};\n`);

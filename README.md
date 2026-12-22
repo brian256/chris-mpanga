@@ -11,7 +11,7 @@ templates belong in private storage, not here.
 
 | Folder | What it holds |
 |---|---|
-| `site/` | The website: home, `/about`, `/contact`, `/intake`, `/samples`, and `/development`, where Chris answers questions and shares links. Plain HTML, CSS and JavaScript, with no build step |
+| `site/` | The website: home, `/about`, `/contact`, `/intake`, `/samples`, `/approve`, and `/development`, where Chris answers questions and shares links. Plain HTML, CSS and JavaScript, with no build step |
 | `content/` | Chris's bio in several lengths, and the questions that will complete it |
 | `documents/` | The wording of the work order (one-off jobs) and agreement (repeating work), and the script that builds them |
 | `templates/` | Blank work order, agreement, payment, report and emergency forms |
@@ -34,9 +34,14 @@ copy, with his checks and a summary for the paperwork, is at `intake/?for=chris`
 The terms and privacy statement are in `site/legal.js`, and must match `documents/documents.mjs`.
 
 After changing the work order or agreement, run `node documents/build.mjs`. It
-rewrites templates 01 and 02 and the watermarked samples shown at `/samples`. The
+rewrites templates 01 and 02, the approval page's wording and the watermarked samples shown at `/samples`. The
 site shows pictures of the pages, so there is no file to download, though anyone
 can still take a screenshot. The names and figures in the samples are made up.
+
+Clients accept a document at `/approve` by typing "I approve" or "I agree". Chris
+can send a link that fills in the details, such as
+`approve/?doc=work-order&ref=WO-270104-01`. The `doc` can be `work-order`,
+`agreement`, `payment` or `emergency`. Never put names or amounts in the link.
 
 ## Placeholders
 

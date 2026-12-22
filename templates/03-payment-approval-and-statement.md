@@ -20,7 +20,15 @@ in writing.
 | How Chris checked the payee | |
 | Needed by | |
 
-**Client's answer:** Approved / Not approved / Question  **Date and time:** [ ]
+**Client's answer:** I approve / Not approved / Question
+
+**Full name:** [name]  **Sent from:** [email or number in the work order or agreement]  **Date and time:** [ ]
+
+> By typing "I approve" with your full name, you confirm that you've read the
+> payment request, that you have the right to accept it, and that you mean your
+> typed words and name to be your signature. Once Chris receives your reply, he
+> may pay this amount to this payee, once. Any change to either needs a new
+> approval.
 
 If the payee's bank or mobile money details change, Chris confirms the change by
 calling a number he already had, then asks the client to approve it again.

@@ -41,3 +41,15 @@ In any emergency, call the police on 999 first, then Chris on +256 775 887 644.
 
 **Access to Chris:** Standard, 5 am to 9 pm East Africa Time, with texts left at
 other times seen within a few hours / Round the clock, paid
+
+## The client's yes
+
+**Client types:** I agree
+
+**Full name:** [name]  **Sent from:** [email or number in the work order or agreement]  **Date and time:** [ ]
+
+> By typing "I agree" with your full name, you confirm that you've read the
+> emergency instructions, that you have the right to accept them, and that you
+> mean your typed words and name to be your signature. Once Chris receives your
+> reply, he may act on them, up to the limits they set, until you change or
+> withdraw them in writing.

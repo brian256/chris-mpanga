@@ -20,7 +20,8 @@ const parties = (fill) => [
   facts(
     ['I am', `${CHRIS}. In this document, “I” means Chris.`],
     ['You are', fill('Jane Sample, of Toronto, Canada', '[full name, city and country]')],
-    ['How to reach you', fill('WhatsApp, weekday evenings in Toronto', '[best way, days and times]')],
+    ['Your email and WhatsApp', fill('jane@example.com, or WhatsApp on +1 416 555 0142', '[email address and number you’ll approve from]')],
+    ['Best time to call', fill('Weekday evenings in Toronto', '[days and times]')],
     ['Identity checked', fill('Passport, seen on a video call', '[document and date]')],
   ),
 ];
@@ -88,16 +89,50 @@ const PROBLEMS = p('Tell me first. I’ll reply in writing within [5 working day
 
 const aiChoice = (fill) => facts(['AI tools', fill('Allowed, but not for family matters', 'Allowed / Not allowed / Not for: [matters]')]);
 
-const signatures = (fill) => ({
-  type: 'grid',
-  sign: true,
-  head: ['', 'Chris', 'You'],
-  rows: [
-    ['Name', 'John Chris Mpanga', fill('Jane Sample', '')],
-    ['Signature', fill('Sample, not signed', ''), fill('Sample, not signed', '')],
-    ['Date', '', ''],
-  ],
+// How clients accept each document by typing. build.mjs also hands this to the
+// approval page as site/approve/wording.js, so both always say the same thing.
+const yes = (phrase, thing, effect) => ({
+  phrase,
+  confirm: `By typing “${phrase}” with your full name, you confirm that you’ve read ${thing}, that you have the right to accept it, and that you mean your typed words and name to be your signature. ${effect}`,
 });
+export const acceptance = {
+  'work-order': {
+    name: 'Work order',
+    note: 'For a one-off job',
+    ...yes('I approve', 'this whole work order', 'Once I receive your reply, this work order is fully executed and binds us both. No handwritten signature or paper copy is needed.'),
+  },
+  agreement: {
+    name: 'Agreement',
+    note: 'For work that repeats',
+    ...yes('I agree', 'this whole agreement', 'Once I receive your reply, this agreement is fully executed and binds us both. No handwritten signature or paper copy is needed.'),
+  },
+  payment: {
+    name: 'Payment',
+    note: 'One amount to one payee',
+    ...yes('I approve', 'the payment request', 'Once I receive your reply, I may pay this amount to this payee, once. Any change to either needs a new approval.'),
+  },
+  emergency: {
+    name: 'Emergency instructions',
+    note: 'What I may do if I can’t reach you',
+    ...yes('I agree', 'the emergency instructions', 'Once I receive your reply, I may act on them, up to the limits they set, until you change or withdraw them in writing.'),
+  },
+};
+
+const accept = (fill, kind) => {
+  const { name, phrase, confirm } = acceptance[kind];
+  const doc = name.toLowerCase();
+  return [
+    p(`You don’t need to print or sign anything. Type “${phrase}” with your full name and the ${doc} number, and send it from an email address or WhatsApp number listed at the top. You can use the approval page on my website, or simply reply to my message.`),
+    { type: 'notice', text: confirm },
+    grid(
+      ['', 'Chris', 'You'],
+      ['Name', 'John Chris Mpanga', fill('Jane Sample', '[full name]')],
+      ['Accepted by', `Sending you this ${doc}`, fill(`Typing “${phrase}” (sample)`, `Typing “${phrase}”`)],
+      ['Date and time', fill('Sample, not sent', ''), fill('Sample, not sent', '')],
+    ),
+    p(`I confirm in writing that I’ve received it before I start. Your yes covers only this version, so any change needs a new one. If you prefer, we can both sign by hand instead. A typed yes can’t replace a power of attorney, a land transfer or any other document that the law requires in a different form.`),
+  ];
+};
 
 export const workOrder = (fill) => ({
   file: 'work-order',
@@ -157,8 +192,7 @@ export const workOrder = (fill) => ({
     h('If something goes wrong'),
     PROBLEMS,
     h('Your yes'),
-    p('Work starts once we’ve both signed, or once you’ve replied “I approve” in writing to this exact document.'),
-    signatures(fill),
+    ...accept(fill, 'work-order'),
   ],
 });
 
@@ -226,11 +260,10 @@ export const agreement = (fill) => ({
     h('Responsibility'),
     RESPONSIBILITY,
     h('Changes and ending'),
-    p('Changes count only when we’ve both agreed them in writing. Either of us can end this agreement with [30 days’] written notice, or at once if the other seriously breaks it. Within [14 days] I hand over keys, documents and records, return unspent money and send a final statement. You pay for work already done and approved.'),
+    p('Changes count only when we’ve both agreed them in writing, and a typed yes is enough. Either of us can end this agreement with [30 days’] written notice, or at once if the other seriously breaks it. Within [14 days] I hand over keys, documents and records, return unspent money and send a final statement. You pay for work already done and approved.'),
     h('If something goes wrong'),
     PROBLEMS,
-    h('Signatures'),
-    p('Work starts once we’ve both signed.'),
-    signatures(fill),
+    h('Your yes'),
+    ...accept(fill, 'agreement'),
   ],
 });

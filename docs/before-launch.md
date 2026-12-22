@@ -18,8 +18,14 @@
       and 131, sets the form, registration and who may witness one signed abroad.
       Confirm the rules for the countries where clients live.
 - [ ] **The work order and agreement.** Review both, above all the clauses on money,
-      privacy, emergencies and responsibility, whether a written "I approve" is
-      enough to accept a work order, and whether stamp duty applies.
+      privacy, emergencies and responsibility, and whether stamp duty applies.
+- [ ] **Typed acceptance.** Clients accept by typing "I approve" or "I agree".
+      Confirm this is enough. The [Electronic Transactions
+      Act](https://ulii.org/akn/ug/act/2011/8/eng@2011-03-18/source.pdf) accepts
+      contracts and signatures made electronically, and says a contract is formed
+      when the acceptance is received. It leaves out powers of attorney, wills and
+      registrable land documents. Whoever relies on a message must be able to prove
+      it is genuine, so keep the original email or WhatsApp message.
 - [ ] **Terms and privacy statement.** Modelled on Olympia & Associates' pages, with
       Ugandan law in place of Albertan. Olympia promises that client data never
       goes into AI tools. Chris can't promise that if Claude agents do his desk

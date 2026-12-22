@@ -16,7 +16,8 @@ For one job, done once.
 | --- | --- |
 | I am | John Chris Mpanga, trading as [business name], registration number [number], of [address], Uganda. In this document, “I” means Chris. |
 | You are | [full name, city and country] |
-| How to reach you | [best way, days and times] |
+| Your email and WhatsApp | [email address and number you’ll approve from] |
+| Best time to call | [days and times] |
 | Identity checked | [document and date] |
 
 ## 2. The job
@@ -121,10 +122,14 @@ Tell me first. I’ll reply in writing within [5 working days]. If that doesn’
 
 ## 13. Your yes
 
-Work starts once we’ve both signed, or once you’ve replied “I approve” in writing to this exact document.
+You don’t need to print or sign anything. Type “I approve” with your full name and the work order number, and send it from an email address or WhatsApp number listed at the top. You can use the approval page on my website, or simply reply to my message.
+
+> **By typing “I approve” with your full name, you confirm that you’ve read this whole work order, that you have the right to accept it, and that you mean your typed words and name to be your signature. Once I receive your reply, this work order is fully executed and binds us both. No handwritten signature or paper copy is needed.**
 
 |  | Chris | You |
 | --- | --- | --- |
-| Name | John Chris Mpanga |  |
-| Signature |  |  |
-| Date |  |  |
+| Name | John Chris Mpanga | [full name] |
+| Accepted by | Sending you this work order | Typing “I approve” |
+| Date and time |  |  |
+
+I confirm in writing that I’ve received it before I start. Your yes covers only this version, so any change needs a new one. If you prefer, we can both sign by hand instead. A typed yes can’t replace a power of attorney, a land transfer or any other document that the law requires in a different form.

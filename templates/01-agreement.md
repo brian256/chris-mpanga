@@ -16,7 +16,8 @@ For work that repeats, such as monthly care of a property.
 | --- | --- |
 | I am | John Chris Mpanga, trading as [business name], registration number [number], of [address], Uganda. In this document, “I” means Chris. |
 | You are | [full name, city and country] |
-| How to reach you | [best way, days and times] |
+| Your email and WhatsApp | [email address and number you’ll approve from] |
+| Best time to call | [days and times] |
 | Identity checked | [document and date] |
 
 You appoint me as an independent agent to do the work below in Greater Kampala: Kampala, Wakiso, Entebbe and Mukono.
@@ -129,18 +130,22 @@ I’ll act honestly and with reasonable care. I must make good any money of your
 
 ## 12. Changes and ending
 
-Changes count only when we’ve both agreed them in writing. Either of us can end this agreement with [30 days’] written notice, or at once if the other seriously breaks it. Within [14 days] I hand over keys, documents and records, return unspent money and send a final statement. You pay for work already done and approved.
+Changes count only when we’ve both agreed them in writing, and a typed yes is enough. Either of us can end this agreement with [30 days’] written notice, or at once if the other seriously breaks it. Within [14 days] I hand over keys, documents and records, return unspent money and send a final statement. You pay for work already done and approved.
 
 ## 13. If something goes wrong
 
 Tell me first. I’ll reply in writing within [5 working days]. If that doesn’t settle it, we try [mediation] before going to court. The laws of Uganda apply.
 
-## 14. Signatures
+## 14. Your yes
 
-Work starts once we’ve both signed.
+You don’t need to print or sign anything. Type “I agree” with your full name and the agreement number, and send it from an email address or WhatsApp number listed at the top. You can use the approval page on my website, or simply reply to my message.
+
+> **By typing “I agree” with your full name, you confirm that you’ve read this whole agreement, that you have the right to accept it, and that you mean your typed words and name to be your signature. Once I receive your reply, this agreement is fully executed and binds us both. No handwritten signature or paper copy is needed.**
 
 |  | Chris | You |
 | --- | --- | --- |
-| Name | John Chris Mpanga |  |
-| Signature |  |  |
-| Date |  |  |
+| Name | John Chris Mpanga | [full name] |
+| Accepted by | Sending you this agreement | Typing “I agree” |
+| Date and time |  |  |
+
+I confirm in writing that I’ve received it before I start. Your yes covers only this version, so any change needs a new one. If you prefer, we can both sign by hand instead. A typed yes can’t replace a power of attorney, a land transfer or any other document that the law requires in a different form.
