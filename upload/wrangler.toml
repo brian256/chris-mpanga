@@ -1,0 +1,16 @@
+name = "chris-private-upload"
+main = "src/worker.js"
+compatibility_date = "2026-08-01"
+# Only one address may reach the Worker, and Cloudflare Access must guard it.
+preview_urls = false
+
+# Set these three in the Cloudflare dashboard, not here: this repository is public.
+#   TEAM_DOMAIN  https://<team>.cloudflareaccess.com
+#   POLICY_AUD   the Access application's audience tag
+#   STAFF        who may open files, as comma-separated emails
+# The Worker refuses everyone until the first two are set.
+keep_vars = true
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "chris-client-ids"
