@@ -19,6 +19,11 @@
       Confirm the rules for the countries where clients live.
 - [ ] **The client agreement.** Review it all, above all sections 4, 7, 8 and 10,
       and whether stamp duty applies.
+- [ ] **Terms and privacy statement.** Modelled on Olympia & Associates' pages, with
+      Ugandan law in place of Albertan. Olympia promises that client data never
+      goes into AI tools. Chris can't promise that if Claude agents do his desk
+      work, so his statement says AI may be used, with consent and an opt-out.
+      Confirm that wording. Olympia's indemnity clause is left out.
 - [ ] **Business registration, tax and any licence** for managing property.
 
 These notes come from summaries and online copies, not legal advice.
@@ -51,5 +56,6 @@ These notes come from summaries and online copies, not legal advice.
 - [ ] Test the urgent route from start to finish
 - [ ] Remove the `robots` noindex line from each page in `site/`
 - [ ] Remove `site/development/` and its footer links
-- [ ] Add a privacy notice
+- [x] Draft the terms of service and privacy statement (`site/legal.js`)
+- [ ] Fill the brackets in both, and have the advocate review them
 - [ ] Choose the web address and hosting

@@ -78,7 +78,11 @@ people involved.
   software does not approve payments or make decisions for the client. The
   client may ask Chris not to use it for a particular matter.
 - Chris tells the client promptly if their information is lost or seen by
-  someone who should not have it.
+  someone who should not have it, and reports it to the Personal Data Protection
+  Office as the law requires.
+- The client may ask to see, correct or delete their information, or stop Chris
+  using it. Chris answers a request to see it within 30 days, and a request to
+  stop using it within 14 days.
 - Records are kept for [period], then deleted or returned.
 
 ## 8. Emergencies

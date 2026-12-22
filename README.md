@@ -11,7 +11,7 @@ templates belong in private storage, not here.
 
 | Folder | What it holds |
 |---|---|
-| `site/` | The website: home, `/about`, `/contact`, and `/development`, where Chris answers questions and shares links. Plain HTML, CSS and JavaScript, with no build step |
+| `site/` | The website: home, `/about`, `/contact`, `/intake`, and `/development`, where Chris answers questions and shares links. Plain HTML, CSS and JavaScript, with no build step |
 | `content/` | Chris's bio in several lengths, and the questions that will complete it |
 | `templates/` | Blank client agreement, job order, payment, report and emergency forms |
 | `docs/` | The Claude agents plan, and what must be confirmed before launch |
@@ -27,6 +27,10 @@ Search engines are asked not to list the draft. The forms send nothing themselve
 they open a box with the finished message, for the visitor to copy, email or send
 on WhatsApp. Chris's number and email are set at the top of `site/site.js` and on
 the home and contact pages.
+
+The intake questions are plain text in `site/intake/intake-items.js`. Chris's own
+copy, with his checks and a summary for the job order, is at `intake/?for=chris`.
+The terms and privacy statement are in `site/legal.js`, and must match `templates/`.
 
 ## Placeholders
 
